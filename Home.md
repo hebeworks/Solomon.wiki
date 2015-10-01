@@ -1,0 +1,1 @@
+Welcome to the Solomon wiki. We'll be using this for support notes for developers and users alike.
