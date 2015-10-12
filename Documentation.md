@@ -1,1 +1,5 @@
-The following wiki pages have been created to provide developers with general information and guidance. The contents are based on questions and feedback received. If you can't find an answer to your question please email us and we'll provide one as soon as we can: support@mysolomon.co.uk.
+The following wiki pages have been created to provide developers with detailed information about working with Solomon, as well as providing best practice guidance about how to contribute their own code. The contents are based on questions and feedback received. If you can't find an answer to your question please email us and we'll provide one as soon as we can: support@mysolomon.co.uk.
+
+##Contents
+* [[Environment and Installtion | environment-and-installation]]
+* [[Working with SVGs]]
