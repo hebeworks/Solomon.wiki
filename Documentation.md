@@ -3,6 +3,6 @@ The following wiki pages have been created to provide developers with detailed i
 ##Contents
 * [[Environment and Installation | environment-and-installation]]
 * [[Local Development]]
-* [[Working with Code Generators]]
+* [[Generating a Dashboard Story]]
 * [[Working with SASS]]
 * [[Working with SVGs]]
