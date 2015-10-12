@@ -1,5 +1,5 @@
 [[Home]]  
-[[Dashboard User Support]]  
-[[Dashboard Developer Support]]  
-[[Platform Support]]  
+[[Using the Dashboard | Dashboard User Support]]  
+[[Installation and Development]]
+[[Dashboard Developer Support]]    
 [[FAQs]]
