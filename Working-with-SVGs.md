@@ -1,4 +1,3 @@
-##Solomon and SVG files
 We want Solomon to look sharp at all pixel densities (e.g. Retina) and so we use SVG files whenever it's practical to do so.
 
 In many cases, SVGs are used in Solomon as icons and require hover states. If the icon is included as a background image then CSS cannot be used to achieve the hover state and additional code would usually be added to the markup as a work around. To avoid bloated markup slowing page loading speeds we are using [Grunticon](http://www.grunticon.com) to lazy load SVG files instead. 
