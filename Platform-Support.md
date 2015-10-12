@@ -1,11 +1,10 @@
-#Platform Support
 This page contains information for developers wanting to contribute to our community and who require support with setting up their environment and installing a local of Solomon locally.
 
 ##Contents
-* [Setting up your environment](##setting-up-your-environment)
-* [Installation on UNIX and Linux machines](##installation-on-unix-and-linux-machines)
-* [Installation on Windows machines](##installation-on-windows-machines)
-* [Running and Development](##running-and-development)
+* [Setting up your environment](#setting-up-your-environment)
+* [Installation on UNIX and Linux machines](#installation-on-unix-and-linux-machines)
+* [Installation on Windows machines](#installation-on-windows-machines)
+* [Running and Development](#running-and-development)
 
 ##Setting up your environment
 The following items should be installed on your machine before you proceed:
