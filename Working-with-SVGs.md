@@ -18,3 +18,5 @@ Grunticon also creates PNG fallback images for use with browsers that don't like
 For configuration options, check Gruntfile.js.
 ###Further reading
 See the [Grunticon documentation](http://www.grunticon.com) for more support.
+
+[[Return to Documentation|documentation]]
