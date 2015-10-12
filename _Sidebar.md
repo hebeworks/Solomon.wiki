@@ -1,2 +1,5 @@
 [[Home]]  
+[[Dashboard User Support]]  
+[[Dashboard Developer Support]]  
+[[Platform Support]]  
 [[FAQs]]
