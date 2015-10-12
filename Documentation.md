@@ -4,5 +4,6 @@ The following wiki pages have been created to provide developers with detailed i
 * [[Environment and Installation | environment-and-installation]]
 * [[Local Development]]
 * [[Generating a Dashboard Story]]
+* [[Running Tests]]
 * [[Working with SASS]]
 * [[Working with SVGs]]
