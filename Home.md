@@ -8,6 +8,6 @@ Solomon is a growing ecosystem of 'hyperlocal' technologies, built using [Ember.
 Solomon was born out of partnerships with large organisations looking to make Open Data easy to understand. We released our interactive Dashboard product with the first full-scale Solomon implementation, [Leeds City Dashboard](http://dashbaord.leedsdatamill.org).
 
 ### Need Help?
-- [[Dashboard User Support]]
-- [[Dashboard Developer Support]]
-- [[Platform Support]]
+- [[Dashboard User Support]] (using the Dashboard)
+- [[Dashboard Developer Support]] (generating and deploying Stories)
+- [[Platform Support]] (environment and installation etc.)
