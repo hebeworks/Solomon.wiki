@@ -3,6 +3,7 @@ To run Solomon in your local development environment, open your terminal or comm
 
 To test Solomon is running visit [http://localhost:4200](http://localhost:4200).
 
+##Reviewing
 One of the many benefits of using [Ember-cli](http://www.ember-cli.com) is that WebSockets can be used to update your browser whenever changes to your code are saved.  
 
 ##Building for deployment
