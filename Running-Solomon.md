@@ -1,4 +1,3 @@
-##Running Solomon
 To run Solomon open your terminal or command prompt and enter the following command:
 * `ember serve`  
 
