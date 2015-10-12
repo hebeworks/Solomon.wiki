@@ -6,4 +6,4 @@
 
 ##Help for developers
 * [[Environment and installation]]  
-* [[Dashboard Developer Support]]   
+* [[Documentation | Dashboard Developer Support]]   
