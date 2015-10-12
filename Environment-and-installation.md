@@ -3,7 +3,6 @@ This page contains information for developers wanting to contribute to our commu
 ##Contents
 * [Installation on UNIX and Linux machines](#installation-on-unix-and-linux-machines)
 * [Installation on Windows machines](#installation-on-windows-machines)
-* [Running Solomon](#running-solomon)
 
 ##Installation on UNIX and Linux machines 
 ###Step 1 - setting up your environment
@@ -44,9 +43,3 @@ To check if your installation has been successful try [running](#run-solomon) So
 
 ### Windows performance
 Windows rebuilds can be significantly slower than other platforms. We have added ember-cli-windows-addon to help improve matters. See [ember-cli-windows-addon](http://www.ember-cli.com/#windows) for more information.
-
-##Running Solomon
-To run Solomon open your terminal or command prompt and enter the following command:
-* `ember serve`  
-
-To test Solomon is running visit [http://localhost:4200](http://localhost:4200).
