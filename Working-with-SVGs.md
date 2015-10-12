@@ -7,13 +7,15 @@ In many cases, SVGs are used in Solomon as icons and require hover states. If th
 ###Storing your images
 The key to using Grunticon is storing your SVG files in the right location. For Solomon this is: /public/assets/img/svg/embed.
 ###Running Grunticon
-Grunticon should be run each time you add a new SVG to the folder listed above. To run Grunticon open terminal or command prompt, `cd` to the directory containing your clone of Solomon and run the following:
+Grunticon should be run each time you add a new SVG to the folder listed above. To run Grunticon open terminal or command prompt, `cd` to the directory containing your clone of Solomon and run the following command:
 * `grunt svg`
 
-This command grabs your SVG files and transforms them into 'data URIs' that can be added to your markup as a class. For example, if you have an SVG called my-icon.svg, once Grunticon has finished its work it can be added to your markup as `class="svg-my-icon"` wherever you want the SVG to appear. 
+This command grabs your SVG files and transforms them into data URIs, injects them into a stylesheet and assigns classnames using a predetermined patters. For example, if you have an SVG called my-icon.svg, once Grunticon has finished its work it can be added to your markup as `class="svg-my-icon"` wherever you want the SVG to appear. 
 ###Manipulating with CSS
-By default Grunticon adds SVGs as background images. Once Grunticon has been run on an SVG, however, you can target the resulting classname with CSS if you append it with `data-grunticon-embed` in your markup. For example, using `<class="svg-my-icon" data-grunticon-embed></>` would allow you to target `.svg-my-icon` in your SASS file.
+By default Grunticon will add an SVG as background images. By appending `data-grunticon-embed` to the classname in your markup, however, you can use target your SVG with CSS. For example, using `<class="svg-my-icon" data-grunticon-embed></>` would allow you to target `.svg-my-icon` and manipulate that element's style.
 ###Fallback images
 Grunticon also creates PNG fallback images for use with browsers that don't like SVGs.  
 ###Configuring Grunticon
 For configuration options, check Gruntfile.js.
+###Further reading
+See the [Grunticon documentation](http://www.grunticon.com) for more support.
