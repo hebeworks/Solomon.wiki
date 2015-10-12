@@ -1,6 +1,8 @@
-To run Solomon open your terminal or command prompt and enter the following command:
+To run Solomon in your local development environment, open your terminal or command prompt and enter the following command:
 * `ember serve`  
 
 To test Solomon is running visit [http://localhost:4200](http://localhost:4200).
+
+One of the many benefits of using [Ember-cli](http://www.ember-cli.com) is that WebSockets can be used to update your browser whenever changes to your code are saved.  
 
 [[Return to Documentation|documentation]]
