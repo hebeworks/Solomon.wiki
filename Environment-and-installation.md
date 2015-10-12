@@ -21,6 +21,8 @@ Open your terminal and enter the following commands:
 
 To check if your installation has been successful try [[running|running-solomon]] Solomon.
 
+[[Return to Documentation|documentation]]
+
 ##Installation on Windows machines:
 *The following instructions have been tested on a generic Windows 7 installation.*
 
@@ -44,4 +46,4 @@ To check if your installation has been successful try [[running|running-solomon]
 ### Windows performance
 Windows rebuilds can be significantly slower than other platforms. We have added ember-cli-windows-addon to help improve matters. See [ember-cli-windows-addon](http://www.ember-cli.com/#windows) for more information.
 
-[[Back to Documentation|documentation]]
+[[Return to Documentation|documentation]]
