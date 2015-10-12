@@ -2,6 +2,6 @@ The following wiki pages have been created to provide developers with detailed i
 
 ##Contents
 * [[Environment and Installation | environment-and-installation]]
-* [[Running Solomon]]
+* [[Running Solomon Locally]]
 * [[Working with SASS]]
 * [[Working with SVGs]]
