@@ -1,7 +1,7 @@
 [[Home]]  
-#Help for users
+##Help for users
 [[Using the Dashboard | Dashboard User Support]]  
-#Help for developer
+##Help for developers
 * [[Environment and installation]]  
 * [[Dashboard Developer Support]]   
 
