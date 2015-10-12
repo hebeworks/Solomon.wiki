@@ -1,9 +1,9 @@
 #Contents
 * [[Home]] 
  
-##Help for users
+###Help for users
 * [[Using the Dashboard | Dashboard User Support]]  
 
-##Help for developers
+###Help for developers
 * [[Environment and installation]]  
 * [[Documentation | Dashboard Developer Support]]   
