@@ -20,7 +20,7 @@ Open your terminal and enter the following commands:
 * `npm install`
 * `bower install`
 
-To check if your installation has been successful try [running](#running-and-development) Solomon.
+To check if your installation has been successful try [running](#run-solomon) Solomon.
 
 ##Installation on Windows machines:
 *The following instructions have been tested on a generic Windows 7 installation.*
@@ -40,13 +40,13 @@ Open your command prompt and enter the following commands. Whenever possible, ru
 * `bower install`
 * `ember windows`
 
-To check if your installation has been successful try [running](#running-and-development) Solomon.
+To check if your installation has been successful try [running](#run-solomon) Solomon.
 
 ### Windows performance
 Windows rebuilds can be significantly slower than other platforms. We have added ember-cli-windows-addon to help improve matters. See [ember-cli-windows-addon](http://www.ember-cli.com/#windows) for more information.
 
-##Running and Development
-To run Solomon open your terminal and enter the following command:
+##Run Solomon
+To run Solomon open your terminal or command prompt and enter the following command:
 * `ember serve`  
 
 To test Solomon is running visit [http://localhost:4200](http://localhost:4200).
