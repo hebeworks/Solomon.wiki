@@ -1,4 +1,4 @@
-#Contents
+#Quick Links
 * [[Home]] 
  
 ###Help for users
