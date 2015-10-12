@@ -19,7 +19,7 @@ Open your terminal and enter the following commands:
 * `npm install`
 * `bower install`
 
-To check if your installation has been successful try [running | running-solomon] Solomon.
+To check if your installation has been successful try [running | #running-solomon] Solomon.
 
 ##Installation on Windows machines:
 *The following instructions have been tested on a generic Windows 7 installation.*
