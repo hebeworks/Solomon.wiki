@@ -1,5 +1,5 @@
 # Welcome to the Solomon wiki  
-This wiki has been created as a point of reference for anyone who wants help with Solomon. It's a living document that the Solomon community is writing together, as we go.
+This wiki has been created as a point of reference for anyone who wants help with Solomon. It's a living document that the Solomon community will continue to curate together.
 
 ### About Solomon
 Solomon is a growing ecosystem of 'hyperlocal' technologies, built using [Ember.js](http://emberjs.com) and easily combined to create powerful tools and projects for use on the web. 
