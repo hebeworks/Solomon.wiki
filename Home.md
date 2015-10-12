@@ -12,5 +12,5 @@ Solomon was born out of partnerships with large organisations looking to make Op
 * [[Using the Dashboard | Dashboard User Support]] 
 
 ### Help for developers
-* [[Installation and development]]
+* [[Environment and installation]]
 * [[Documentation]]
