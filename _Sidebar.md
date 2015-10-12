@@ -1,4 +1,6 @@
-[[Home]]  
+#Contents
+* [[Home]] 
+ 
 ##Help for users
 * [[Using the Dashboard | Dashboard User Support]]  
 
