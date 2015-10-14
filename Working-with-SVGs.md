@@ -6,7 +6,7 @@ In many cases, SVGs are used in Solomon as icons and require hover states. If th
 ###Storing your images
 The key to using Grunticon is storing your SVG files in the right location. For Solomon this is: /public/assets/img/svg/embed.
 ###Running Grunticon
-Grunticon should be run each time you add a new SVG to the folder listed above. To run Grunticon open terminal or command prompt, `cd` to the directory containing your clone of Solomon and run the following command:
+Grunticon should be run each time you add a new SVG to the folder listed above. To run Grunticon open terminal or command prompt, `cd` to the directory containing your clone of Solomon and execute the following command:
 * `grunt svg`
 
 This command grabs your SVG files and transforms them into data URIs, injects them into a stylesheet and assigns classnames using a predetermined patters. For example, if you have an SVG called my-icon.svg, once Grunticon has finished its work it can be added to your markup as `class="svg-my-icon"` wherever you want the SVG to appear. 
