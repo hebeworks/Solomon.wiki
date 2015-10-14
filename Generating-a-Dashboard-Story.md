@@ -8,7 +8,7 @@ To create a new Story for use in the Solomon Dashboard, open your terminal or co
 Once executed, all the files for your Story will be generated as follows:
 
 * `/app/components/stories/complete/your-story-name/component.js` - the controller for your Story, add any and all JavaScript here. The generated file contains basic scaffolding to get you going.
-* `/app/components/stories/complete/your-story-name/template.hbs` - the template for your Story, add all of your markup and use {{handlebars}} to bind data from your controller. Basic markup is included in the generated file to get you started.
+* `/app/components/stories/complete/your-story-name/template.hbs` - the template for your Story, add all of your markup and use [{{handlebars}}](http://guides.emberjs.com/v1.10.0/templates/handlebars-basics/) to bind data from your controller. Basic markup is included in the generated file to get you started.
 * `/app/styles/components/stories/_your-story-name.scss` - a stylesheet for your Story that can be [[edited using SASS | working-with-sass]].
 
 ##Destroying a Story
