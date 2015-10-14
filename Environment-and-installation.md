@@ -9,11 +9,11 @@ This page contains information for developers wanting to contribute to our commu
 The following items must be installed on your machine before you proceed with installation:
 * [Git](http://git-scm.com/)
 * [Node.js](http://nodejs.org/) with Node Package Manager (NPM)
-* [Bower](http://bower.io/). With NPM installed you can enter `npm install -g bower` into your terminal.
-* [Ember CLI](http://www.ember-cli.com/). With NPM installed your can enter `npm install -g ember-cli` into your terminal.
+* [Bower](http://bower.io/). With NPM installed you can execute `npm install -g bower` into your terminal.
+* [Ember CLI](http://www.ember-cli.com/). With NPM installed your can execute `npm install -g ember-cli` into your terminal.
 
 ###Step 2 - clone this repository
-Open your terminal and enter the following commands:
+Open your terminal and execute the following commands:
 * `git clone https://github.com/hebeworks/Solomon.git`
 * `cd` into the clone directory
 * `npm install`
@@ -30,11 +30,11 @@ To check if your installation has been successful try [[running|local-developmen
 The following items must be installed on your machine before you proceed with installation:
 * [Git](http://git-scm.com/download/win), making sure you check the "Use GIT from the Windows Command Prompt" option
 * [Node.js](http://nodejs.org/) with Node Package Manager (NPM)
-* [Bower](http://bower.io/). With NPM installed you can enter `npm install -g bower` into your command prompt.
-* [Ember CLI](http://www.ember-cli.com/). With NPM installed your can enter `npm install -g ember-cli` into your command prompt.
+* [Bower](http://bower.io/). With NPM installed you can execute `npm install -g bower` into your command prompt.
+* [Ember CLI](http://www.ember-cli.com/). With NPM installed your can execute `npm install -g ember-cli` into your command prompt.
 
 ###Step 2 - clone this repository
-Open your command prompt and enter the following commands. Whenever possible, run your command prompt as Administrator to avoid speed and installation issues:
+Open your command prompt and execute the commands listed below. Whenever possible, run your command prompt as Administrator to avoid speed and installation issues:
 * `git clone https://github.com/hebeworks/Solomon.git`
 * `cd` into the clone directory
 * `npm install`
