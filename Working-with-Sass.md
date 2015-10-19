@@ -9,22 +9,22 @@ Our aim is to keep our styles as generic and reusable as possible. Wherever we c
 For most instances, we use custom HTML attributes to style Solomon, instead of classes. This has the benefit of reducing specificity and preventing style clashes through name-spacing. Solomon is currently being refactored and so there will be some areas where styles are still applied through classes until they have been updated. Also, SVGs generated and applied through [[Grunticon|Working-with-SVGs]] utilise classes.
 
 ###Styling with attributes
-As mentioned above, Solomon styles are either generic, reusable components or more specific instances. The HTML attributes we use for this take the following form:
+Our custom attributes are named using the basic principles of [BEM](https://en.bem.info/). For those unfamiliar with BEM, the aim is to make the relationship between the different elements of a component obvious, along with any variations thereof. This gives the attributes the following structure:
 
 `[scope]-[block][_element]=“[modifier]”`
 
 Here, `[scope]` is a required prefix which determines the scope of the attribute: whether it’s a generic component or a specific instance. If the attribute is for a generic component, then the prefix would be `cpn`. And if it’s a specific instance, the prefix would be `spc`. This prefixing of the attributes prevents potential conflicts with other HTML attributes.
 
-The name of the component - `[block]` - should then be determined by following the basic principles of [BEM](https://en.bem.info/). For those unfamiliar with BEM, the aim is to make the relationship between the different elements of a component obvious, along with any variations thereof. So, say we have a search component:
+The name of the component - `[block]` -  is where we start to use the principles of BEM. So, say we have a search component:
 
     <div cpn-search>
       <input cpn-search_input />
       <button cpn-search_button>Search</button>
     </div>
 
-The `div` would be the ‘block’ in this instance (or parent, if you like) and the `input` and `button` would be the elements (or children) - `[_element]` - here denoted by the text following the underscore in the attribute. An underscore must only be used in this way, to define elements of a component.
+The `div` would be the ‘block’ in this instance (or parent, if you like) and the `input` and `button` would be the 'elements' (or children) - `[_element]` - here denoted by the text following the underscore in the attribute. An underscore must only be used in this way, to define elements of a component.
 
-The ‘M’ part of BEM stands for ‘modifier’. This is where variations of a component are defined. So, looking back at our search example, let’s say we wanted the input to be larger than the standard:
+The ‘M’ part of BEM stands for ‘modifier’. This is where variations of a component are defined. So, looking back at our search example, let’s say we wanted the input to be larger than the base (unmodified) component:
 
     <div cpn-search>
       <input cpn-search_input=“large” />
@@ -40,11 +40,11 @@ To use these attributes to apply our styles, all we do is use regular CSS attrib
     [cpn-search_input] {…}
     [cpn-seach_button] {…}
 
-Those selectors will target our base (unmodified) components. So, what about our modified elements? They are styled still using the attribute selector, but this time we pass in the value we are using as a modifier:
+Those selectors will target our base components. So, what about our modified elements? They are still styled using the attribute selector, but this time we pass in the value we are using as a modifier:
 
     [cpn-search_input~=“large”] {…}
 
-Notice the `~` before the value is passed in. This targets elements which have the specified value set on the attribute but, and this is crucial, not necessarily just that value. This allows us to pass in multiple modifiers, for example:
+Notice the `~` before the value is passed in. This changes the selector to target elements which have the specified value set on the attribute but, and this is crucial, not necessarily just that value. This allows us to pass in multiple modifiers so, for example:
 
     <input cpn-search_input=“large dark”>
 
@@ -62,12 +62,12 @@ If we didn’t use `~` and our selector was just:
 
 this would not apply the styles from the dark modifier, as this selector is targeting elements with only  `large` as the attribute’s value.
 
-This method applies in the majority of cases, however there are some instances where you would want to target only a certain value. Take a float component, which applies either left, right or none. You would never have more than one value so here we can construct our selector without `~`:
+This method applies in the majority of cases, however there are some instances where you would want to target only a certain value. Take a float component, which applies either left, right or none. You would never have more than one modifier value so here we can construct our selector without `~`:
 
     [cpn-float=“left”] {…}
 
 ###Ready-made styles
-Before making your own component and styles, check first if what you want doesn’t already exist. There are lots of prewritten components available. Similarly, Solomon utilises a Sass library called [Bourbon](http://bourbon.io/docs/). This comes with a myriad of Sass mixins, functions and more which you can use to apply styles without having to author them yourself.
+Before making your own component and styles, check first if what you want doesn’t already exist. There are lots of prewritten components available. Similarly, Solomon utilises a Sass library called [Bourbon](http://bourbon.io/docs/). This comes with a myriad of Sass mixins, functions and more which you can use to apply styles without having to write them yourself.
 
 ###File structure
 Just like with the styles, we like to keep our Sass file structure as organised as possible. You’ll find the Sass files inside ‘app/styles’ Styles are split into their own partials so that each Sass file generally holds the styles for only one thing. Generic components have their own partials and can be found inside the ‘cpn’ folder. And specific styles go in more specific partials. For example, when a story is generated it gets its own partial, inside ‘components/stories’. There are other partials for certain parts of Solomon and others still for app-wide styles. Should you need to add your own partial, make sure you import it into 'app.scss' in the relevant section.
