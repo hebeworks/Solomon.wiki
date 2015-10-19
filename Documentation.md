@@ -5,6 +5,6 @@ The following wiki pages have been created to provide developers with detailed i
 * [[Local Development]]
 * [[Generating a Dashboard Story]]
 * [[Running Tests]]
-* [[Working with SASS]]
+* [[Working with Sass]]
 * [[Working with SVGs]]
 * [[Useful Links]]
