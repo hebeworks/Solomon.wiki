@@ -9,7 +9,7 @@ Our aim is to keep our styles as generic and reusable as possible. Wherever we c
 For most instances, we use custom HTML attributes to style Solomon, instead of classes. This has the benefit of reducing specificity and preventing style clashes through name-spacing. Solomon is currently being refactored and so there will be some areas where styles are still applied through classes until they have been updated. Also, SVGs generated and applied through [[Grunticon|Working-with-SVGs]] utilise classes.
 
 ###Styling with attributes
-Our custom attributes are named using the basic principles of [BEM](https://en.bem.info/). For those unfamiliar with BEM, the aim is to make the relationship between the different elements of a component obvious, along with any variations thereof. This gives the attributes the following structure:
+Our custom attributes are named using the basic principles of [BEM](https://en.bem.info/) (which stands for Block Element Modifier). For those unfamiliar with BEM, the aim is to make the relationship between the different elements of a component obvious, along with any variations thereof. This gives the attributes the following structure:
 
 `[scope]-[block][_element]=“[modifier]”`
 
@@ -22,9 +22,9 @@ The name of the component - `[block]` -  is where we start to use the principles
       <button cpn-search_button>Search</button>
     </div>
 
-The `div` would be the ‘block’ in this instance (or parent, if you like) and the `input` and `button` would be the 'elements' (or children) - `[_element]` - here denoted by the text following the underscore in the attribute. An underscore must only be used in this way, to define elements of a component.
+The `div` would be the ‘Block’ in this instance (or parent, if you like) and the `input` and `button` would be the 'Elements' (or children) - `[_element]` - here denoted by the text following the underscore in the attribute. An underscore must only be used in this way, to define elements of a component.
 
-The ‘M’ part of BEM stands for ‘modifier’. This is where variations of a component are defined. So, looking back at our search example, let’s say we wanted the input to be larger than the base (unmodified) component:
+The ‘M’ part of BEM stands for ‘Modifier’. This is where variations of a component are defined. So, looking back at our search example, let’s say we wanted the input to be larger than the base (unmodified) component:
 
     <div cpn-search>
       <input cpn-search_input=“large” />
