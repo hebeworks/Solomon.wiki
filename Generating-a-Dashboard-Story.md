@@ -3,7 +3,7 @@ To assist developers, we are planning to create a library of code generators for
 ##Generating a Dashboard Story
 To create a new Story for use in the Solomon Dashboard, open your terminal or command prompt, `cd` to the directory containing your clone of Solomon, and execute `ember generate story your-story-name`. 
 
-**Important Note**: as Ember components, all Story names must contain at least on hyphen.
+**Important Note**: as Ember components, all Story names must contain at least one hyphen.
 
 Once executed, all the files for your Story will be generated as follows:
 
