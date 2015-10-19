@@ -42,7 +42,7 @@ To use these attributes to apply our styles, all we do is use regular CSS attrib
 
 Those selectors will target our base (unmodified) components. So, what about our modified elements? They are styled still using the attribute selector, but this time we pass in the value we are using as a modifier:
 
-    [cpn-search_input~=“large”]
+    [cpn-search_input~=“large”] {…}
 
 Notice the `~` before the value is passed in. This targets elements which have the specified value set on the attribute but, and this is crucial, not necessarily just that value. This allows us to pass in multiple modifiers, for example:
 
@@ -58,7 +58,7 @@ and
 
 If we didn’t use `~` and our selector was just:
 
-    [cpn-search_input=“large’]
+    [cpn-search_input=“large’] {…}
 
 this would not apply the styles from the dark modifier, as this selector is targeting elements with only  `large` as the attribute’s value.
 
