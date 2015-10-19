@@ -1,4 +1,4 @@
-This page contains information for developers wanting to contribute to our community and who require support with setting up their environment and installing a local of Solomon locally.
+This page contains information for developers wanting to contribute to our community and who require support with setting up their environment and installing Solomon locally.
 
 ##Contents
 * [Installation on UNIX and Linux machines](#installation-on-unix-and-linux-machines)
@@ -15,7 +15,7 @@ The following items must be installed on your machine before you proceed with in
 ###Step 2 - clone this repository
 Open your terminal and execute the following commands:
 * `git clone https://github.com/hebeworks/Solomon.git`
-* `cd` into the clone directory
+* `cd` into the cloned directory
 * `npm install`
 * `bower install`
 
@@ -36,7 +36,7 @@ The following items must be installed on your machine before you proceed with in
 ###Step 2 - clone this repository
 Open your command prompt and execute the commands listed below. Whenever possible, run your command prompt as Administrator to avoid speed and installation issues:
 * `git clone https://github.com/hebeworks/Solomon.git`
-* `cd` into the clone directory
+* `cd` into the cloned directory
 * `npm install`
 * `bower install`
 * `ember windows`
