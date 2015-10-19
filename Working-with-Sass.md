@@ -4,12 +4,12 @@ We use the SCSS syntax of [Sass](http://sass-lang.com) to build our CSS.
 Providing you have run `ember serve` from your terminal or command prompt, changes to any .scss files will be detected automatically and the CSS compiled for you.
 
 ###Styling Solomon
-Our aim is to keep our styles as generic and reusable as possible. Wherever we can, we take parts of the Dashboard and create components whose styles can easily be reused. So instead of writing the same styles for something that already exists, simply applying the correct markup will utilise the existing styles. Of course, this isn’t applicable in every situation and so there will be some areas where it doesn’t make sense to have a generic component. In this case, we style our elements using more specific hooks.
+Our aim is to keep our styles as generic and reusable as possible. Wherever we can, we take parts of Solomon and create components whose styles can easily be reused. So instead of writing the same styles for something that already exists, simply applying the correct markup will utilise the existing styles. Of course, this isn’t applicable in every situation and so there will be some areas where it doesn’t make sense to have a generic component. In this case, we style our elements using more specific hooks.
 
-For most instances, we use custom HTML attributes to style the Dashboard, instead of classes. This has the benefit of reducing specificity and preventing style clashes through name-spacing. The Dashboard is currently being refactored and so there will be some areas where styles are still applied through classes until they have been updated. Also, SVGs generated and applied through [[Grunticon|Working-with-SVGs]] utilise classes.
+For most instances, we use custom HTML attributes to style Solomon, instead of classes. This has the benefit of reducing specificity and preventing style clashes through name-spacing. Solomon is currently being refactored and so there will be some areas where styles are still applied through classes until they have been updated. Also, SVGs generated and applied through [[Grunticon|Working-with-SVGs]] utilise classes.
 
 ###Styling with attributes
-As mentioned above, the Dashboard styles are either generic, reusable components or more specific instances. The HTML attributes we use for this take the following form:
+As mentioned above, Solomon styles are either generic, reusable components or more specific instances. The HTML attributes we use for this take the following form:
 
 `[scope]-[block][_element]=“[modifier]”`
 
@@ -67,9 +67,9 @@ This method applies in the majority of cases, however there are some instances w
     [cpn-float=“left”] {…}
 
 ###Ready-made styles
-Before making your own component and styles, check first if what you want doesn’t already exist. There are lots of prewritten components available. Similarly, the Dashboard utilises a Sass library called [Bourbon](http://bourbon.io/docs/). This comes with a myriad of Sass mixins, functions and more which you can use to apply styles without having to author them yourself.
+Before making your own component and styles, check first if what you want doesn’t already exist. There are lots of prewritten components available. Similarly, Solomon utilises a Sass library called [Bourbon](http://bourbon.io/docs/). This comes with a myriad of Sass mixins, functions and more which you can use to apply styles without having to author them yourself.
 
 ###File structure
-Just like with the styles, we like to keep our Sass file structure as organised as possible. You’ll find the Sass files inside ‘app/styles’ Styles are split into their own partials so that each Sass file generally holds the styles for only one thing. Generic components have their own partials and can be found inside the ‘cpn’ folder. And specific styles go in more specific partials. For example, when a story is generated it gets its own partial, inside ‘components/stories’. There are other partials for certain parts of the Dashboard and others still for app-wide styles. Should you need to add your own partial, make sure you import it into 'app.scss' in the relevant section. Again, things will be updated during the refactor.
+Just like with the styles, we like to keep our Sass file structure as organised as possible. You’ll find the Sass files inside ‘app/styles’ Styles are split into their own partials so that each Sass file generally holds the styles for only one thing. Generic components have their own partials and can be found inside the ‘cpn’ folder. And specific styles go in more specific partials. For example, when a story is generated it gets its own partial, inside ‘components/stories’. There are other partials for certain parts of Solomon and others still for app-wide styles. Should you need to add your own partial, make sure you import it into 'app.scss' in the relevant section.
 
 [[Return to Documentation|documentation]]
