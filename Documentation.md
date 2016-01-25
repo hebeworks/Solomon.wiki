@@ -8,4 +8,5 @@ The following wiki pages have been created to provide developers with detailed i
 * [[Running Tests]]
 * [[Working with Styles]]
 * [[Working with SVGs]]
+* [[Working with Google Charts]]
 * [[Useful Links]]
