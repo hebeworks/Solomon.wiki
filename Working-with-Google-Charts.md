@@ -22,3 +22,5 @@ Those dimensions contain everything within the chart. But you can also configure
     };
 
 This gives the chart room to display any axis labels you might have.
+
+[[Return to Documentation|documentation]]
