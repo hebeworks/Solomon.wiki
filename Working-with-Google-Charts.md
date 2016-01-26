@@ -1,6 +1,6 @@
 Solomon uses the [Google Charts JavaScript library](https://developers.google.com/chart/) to display graphs within stories.
 
-You can refer to the Google Charts documentation for detailed steps on how to add a chart to Solomon but there are some common settings that can help you to get started.
+You can refer to the Google Charts documentation for detailed steps on how to add a chart to Solomon but there are some common settings that can help you to get started. The library is already loaded into Solomon for you. In the future this will likely be a configuration option that must be enabled to load in the library.
 
 ###Setting up a typical chart Story
 The most common instance of a chart we've used so far in Solomon is a line or column chart within a 2x2 Story. With a header and footer that allows 290px width and 224px height for the chart. So in your chart settings, configure it with those dimensions to fill the space available:
