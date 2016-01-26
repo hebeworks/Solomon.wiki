@@ -44,7 +44,7 @@ Those selectors will target our base components. So, what about our modified ele
 
     [cpn-search_input~=“large”] {…}
 
-Notice the `~` before the value is passed in. This changes the selector to target elements which have the specified value set on the attribute but, and this is crucial, not necessarily just that value. This allows us to pass in multiple modifiers so, for example:
+Notice the `~` before the value is passed in. This changes the selector to target elements which have the specified value set on the attribute but - and this is crucial - not necessarily just that value. This allows us to pass in multiple modifiers so, for example:
 
     <input cpn-search_input=“large dark”>
 
@@ -60,7 +60,7 @@ If we didn’t use `~` and our selector was just:
 
     [cpn-search_input=“large’] {…}
 
-this would not apply the styles from the dark modifier, as this selector is targeting elements with only  `large` as the attribute’s value.
+this would not target the element `<input cpn-search_input=“large dark”>` because `large` isn't the only value of the targeted attribute.
 
 This method applies in the majority of cases, however there are some instances where you would want to target only a certain value. Take a float component, which applies either left, right or none. You would never have more than one modifier value so here we can construct our selector without `~`:
 
