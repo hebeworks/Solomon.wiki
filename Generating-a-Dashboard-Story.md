@@ -1,9 +1,11 @@
 To assist developers, we are planning to create a library of code generators for Solomon components. The first of these will use a blueprint to generate the essential scaffolding for a new Story.
 
 ##Generating a Dashboard Story
-To create a new Story for use in the Solomon Dashboard, open your terminal or command prompt, `cd` to the directory containing your clone of Solomon, and execute `ember generate story your-story-name`. 
+To create a new Story for use in the Solomon Dashboard, open your terminal or command prompt, `cd` to the directory containing your clone of Solomon, and execute:
 
-**Important Note**: as Ember components, all Story names must contain at least one hyphen.
+`ember generate story-basic your-story-name`
+
+>**Important Note**: as Ember components, all Story names must contain at least one hyphen.
 
 Once executed, all the files for your Story will be generated as follows:
 
@@ -14,9 +16,9 @@ Once executed, all the files for your Story will be generated as follows:
 ##Destroying a Story
 Should you wish to delete a Story that you've generated you can `cd` into the directory containing your clone of Solomon and execute the following command:
 
-* `ember destroy my-story-name`
+`ember destroy my-story-name`
 
-**Important Note**: you should use `ember destroy` with care because the action cannot be undone.
+>**Important Note**: you should use `ember destroy` with care because the action cannot be undone.
 
 ##Other generators
 Run `ember help generate` in terminal or command prompt for more details about other code generators in Ember. 
