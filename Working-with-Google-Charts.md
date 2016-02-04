@@ -23,6 +23,10 @@ Those dimensions contain everything within the chart. But you can also configure
 
 This gives the chart room to display any axis labels you might have.
 
+We also apply common styles to all charts across Solomon. To make sure your chart picks these styles up, add the `cpn-google-chart` attribute to the element you're appending the chart to, like so:
+
+    <div cpn-google-chart id="my-google-chart"></div>
+
 Obviously, each chart is different, but this gives a nice starting point to quickly add a chart to Solomon and then configure as required.
 
 [[Return to Documentation|documentation]]
