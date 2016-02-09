@@ -13,9 +13,13 @@ Our custom attributes are named using the basic principles of [BEM](https://en.b
 
 `[scope]-[block][_element]=“[modifier]”`
 
-Here, `[scope]` is a required prefix which determines the scope of the attribute: whether it’s a generic component or a specific instance. If the attribute is for a generic component, then the prefix would be `cpn`. And if it’s a specific instance, the prefix would be `spc`. This prefixing of the attributes prevents potential conflicts with other HTML attributes.
+Here, `[scope]` is a required prefix which determines the scope of the attribute: whether it’s a generic component or a specific instance. If the attribute is for a generic component, then the prefix would be `cpn`; and if it’s a specific instance, the prefix would be `spc`. For example, we might have a component which applies margin to an element, `cpn-margin="bottom"` which can be reused by other elements and then another component which contains specific styles for a unique component, `spc-unique-component`. When using both types of attributes on an element, put the specific attribute first as this makes it easier to identify your components:
 
-The name of the component - `[block]` -  is where we start to use the principles of BEM. So, say we have a search component:
+    <div spc-unique-component cpn-margin="bottom">...</div>
+
+Using these prefixes helps prevent potential conflicts with other HTML attributes.
+
+The name of the component - `[block]` -  is where we start to use the principles of BEM. So, say we have a reusable search component:
 
     <div cpn-search>
       <input cpn-search_input />
