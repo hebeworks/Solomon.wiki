@@ -11,7 +11,7 @@ For most instances, we use custom HTML attributes to style Solomon, instead of c
 ###Styling with attributes
 Our custom attributes are named using the basic principles of [BEM](https://en.bem.info/). For those unfamiliar with BEM (which stands for Block Element Modifier), the aim is to make the relationship between the different elements of a component obvious, along with any variations thereof. This gives the attributes the following structure:
 
-`[scope]-[block][_element]=“[modifier]”`
+    [scope]-[block][_element]=“[modifier]”
 
 Here, `[scope]` is a required prefix which determines the scope of the attribute: whether it’s a generic component or a specific instance. If the attribute is for a generic component, then the prefix would be `cpn`; and if it’s a specific instance, the prefix would be `spc`. For example, we might have a component which applies margin to an element, `cpn-margin="bottom"` which can be reused by other elements and then another component which contains specific styles for a unique component, `spc-unique-component`. When using both types of attributes on an element, put the specific attribute first as this makes it easier to identify your components:
 
